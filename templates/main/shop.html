@@ -1,0 +1,221 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Shop - Viraya Productions{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Premium Furniture Shop</h1>
+        <p>Own Luxury Pieces from Our Curated Collection</p>
+    </div>
+
+    <!-- Product Categories -->
+    <div class="shop-categories">
+        <button class="category-btn active" data-category="all">All Products</button>
+        <button class="category-btn" data-category="sofas">Sofas & Seating</button>
+        <button class="category-btn" data-category="tables">Tables & Dining</button>
+        <button class="category-btn" data-category="decor">Decor & Accessories</button>
+        <button class="category-btn" data-category="handcrafted">Handcrafted Items</button>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid">
+        <!-- Sofas & Seating -->
+        <div class="product-item" data-category="sofas">
+            <div class="product-image-container">
+                <img src="{% static 'img/1.png' %}" alt="Luxury 3-Seater Sofa" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Luxury 3-Seater Sofa', '{% static 'img/1.png' %}', 'Premium leather sofa with elegant design', '₹45,000', '₹2,500/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Luxury 3-Seater Sofa</h3>
+                <p>Premium leather sofa with elegant design and comfortable seating</p>
+                <div class="product-pricing">
+                    <span class="price">₹45,000</span>
+                    <span class="rent-rate">₹2,500/day</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="sofas">
+            <div class="product-image-container">
+                <img src="{% static 'img/2.png' %}" alt="Designer Lounge Chair" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Designer Lounge Chair', '{% static 'img/2.png' %}', 'Modern lounge chair perfect for relaxation areas', '₹25,000', '₹1,500/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Designer Lounge Chair</h3>
+                <p>Modern lounge chair perfect for relaxation areas</p>
+                <div class="product-pricing">
+                    <span class="price">₹25,000</span>
+                    <span class="rent-rate">₹1,500/day</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tables & Dining -->
+        <div class="product-item" data-category="tables">
+            <div class="product-image-container">
+                <img src="{% static 'img/3.png' %}" alt="Round Dining Table" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Round Dining Table', '{% static 'img/3.png' %}', 'Elegant round dining table seating 8 people', '₹35,000', '₹2,000/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Round Dining Table</h3>
+                <p>Elegant round dining table seating 8 people</p>
+                <div class="product-pricing">
+                    <span class="price">₹35,000</span>
+                    <span class="rent-rate">₹2,000/day</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="tables">
+            <div class="product-image-container">
+                <img src="{% static 'img/4.png' %}" alt="Coffee Table Set" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Coffee Table Set', '{% static 'img/4.png' %}', 'Modern coffee table with matching side tables', '₹18,000', '₹1,200/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Coffee Table Set</h3>
+                <p>Modern coffee table with matching side tables</p>
+                <div class="product-pricing">
+                    <span class="price">₹18,000</span>
+                    <span class="rent-rate">₹1,200/day</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decor & Accessories -->
+        <div class="product-item" data-category="decor">
+            <div class="product-image-container">
+                <img src="{% static 'img/1.png' %}" alt="Designer Vase Collection" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Designer Vase Collection', '{% static 'img/1.png' %}', 'Set of 3 designer vases for elegant decoration', '₹8,500', '₹800/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Designer Vase Collection</h3>
+                <p>Set of 3 designer vases for elegant decoration</p>
+                <div class="product-pricing">
+                    <span class="price">₹8,500</span>
+                    <span class="rent-rate">₹800/day</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="decor">
+            <div class="product-image-container">
+                <img src="{% static 'img/2.png' %}" alt="Luxury Mirror Set" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Luxury Mirror Set', '{% static 'img/2.png' %}', 'Ornate mirrors perfect for event backdrops', '₹12,000', '₹1,000/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Luxury Mirror Set</h3>
+                <p>Ornate mirrors perfect for event backdrops</p>
+                <div class="product-pricing">
+                    <span class="price">₹12,000</span>
+                    <span class="rent-rate">₹1,000/day</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Handcrafted Items -->
+        <div class="product-item" data-category="handcrafted">
+            <div class="product-image-container">
+                <img src="{% static 'img/3.png' %}" alt="Handcrafted Wooden Art" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Handcrafted Wooden Art', '{% static 'img/3.png' %}', 'Traditional wooden artwork by skilled artisans', '₹15,000', '₹1,500/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Handcrafted Wooden Art</h3>
+                <p>Traditional wooden artwork by skilled artisans</p>
+                <div class="product-pricing">
+                    <span class="price">₹15,000</span>
+                    <span class="rent-rate">₹1,500/day</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-item" data-category="handcrafted">
+            <div class="product-image-container">
+                <img src="{% static 'img/4.png' %}" alt="Ceramic Pottery Set" class="product-image">
+                <div class="product-overlay">
+                    <button class="product-btn" onclick="openProductModal('Ceramic Pottery Set', '{% static 'img/4.png' %}', 'Hand-thrown ceramic pieces with traditional designs', '₹6,500', '₹600/day')">
+                        View Details
+                    </button>
+                </div>
+            </div>
+            <div class="product-info">
+                <h3>Ceramic Pottery Set</h3>
+                <p>Hand-thrown ceramic pieces with traditional designs</p>
+                <div class="product-pricing">
+                    <span class="price">₹6,500</span>
+                    <span class="rent-rate">₹600/day</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="shop-cta">
+        <h2>Interested in Our Products?</h2>
+        <p>Contact us for pricing, availability, and customization options</p>
+        <div class="cta-buttons">
+            <a href="#contact" class="btn btn-primary">Get Quote</a>
+            <a href="{% url 'services' %}" class="btn btn-secondary">View Services</a>
+        </div>
+    </div>
+</div>
+
+<!-- Product Modal -->
+<div id="productModal" class="product-modal">
+    <div class="modal-content">
+        <span class="modal-close">&times;</span>
+        <div class="modal-body">
+            <div class="modal-image">
+                <img id="modalProductImage" src="" alt="">
+            </div>
+            <div class="modal-info">
+                <h2 id="modalProductTitle"></h2>
+                <p id="modalProductDescription"></p>
+                <div class="modal-pricing">
+                    <div class="price-item">
+                        <span class="price-label">Purchase Price:</span>
+                        <span id="modalPurchasePrice" class="price-value"></span>
+                    </div>
+                    <div class="price-item">
+                        <span class="price-label">Daily Rental:</span>
+                        <span id="modalRentalPrice" class="price-value"></span>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary">Request Quote</button>
+                    <button class="btn btn-secondary">Add to Inquiry</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

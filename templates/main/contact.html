@@ -1,0 +1,166 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact Us - Viraya Productions{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Contact Us</h1>
+        <p>Get in Touch for Your Next Luxury Event</p>
+    </div>
+
+    <div class="contact-content">
+        <!-- Contact Form -->
+        <div class="contact-form-section">
+            <h2>Send Us a Message</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-type">Event Type</label>
+                        <select id="event-type" name="event-type">
+                            <option value="">Select Event Type</option>
+                            <option value="wedding">Wedding</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="party">Private Party</option>
+                            <option value="shoot">Photo Shoot</option>
+                            <option value="exhibition">Exhibition</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="event-date">Event Date</label>
+                    <input type="date" id="event-date" name="event-date">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us about your event requirements..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="contact-info-section">
+            <h2>Get in Touch</h2>
+            
+            <!-- Quick Contact Buttons -->
+            <div class="quick-contact">
+                <a href="tel:+919876543210" class="contact-btn phone-btn">
+                    <i class="contact-icon">📞</i>
+                    <div class="contact-details">
+                        <span class="contact-label">Call Us</span>
+                        <span class="contact-value">+91 98765 43210</span>
+                    </div>
+                </a>
+                
+                <a href="https://wa.me/919876543210" class="contact-btn whatsapp-btn" target="_blank">
+                    <i class="contact-icon">💬</i>
+                    <div class="contact-details">
+                        <span class="contact-label">WhatsApp</span>
+                        <span class="contact-value">+91 98765 43210</span>
+                    </div>
+                </a>
+                
+                <a href="mailto:info@virayaproductions.com" class="contact-btn email-btn">
+                    <i class="contact-icon">✉️</i>
+                    <div class="contact-details">
+                        <span class="contact-label">Email Us</span>
+                        <span class="contact-value">info@virayaproductions.com</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Address & Map -->
+            <div class="address-section">
+                <h3>Visit Our Showroom</h3>
+                <div class="address-info">
+                    <div class="address-details">
+                        <p><strong>Viraya Productions</strong></p>
+                        <p>123 Luxury Lane, Premium District</p>
+                        <p>Hubli, Karnataka 580020</p>
+                        <p>India</p>
+                    </div>
+                    <div class="map-link">
+                        <a href="https://maps.google.com/?q=Hubli,Karnataka" target="_blank" class="btn btn-secondary">
+                            <i class="map-icon">🗺️</i>
+                            View on Google Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Business Hours -->
+            <div class="business-hours">
+                <h3>Business Hours</h3>
+                <div class="hours-list">
+                    <div class="hours-item">
+                        <span class="day">Monday - Friday</span>
+                        <span class="time">9:00 AM - 7:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span class="day">Saturday</span>
+                        <span class="time">10:00 AM - 6:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span class="day">Sunday</span>
+                        <span class="time">10:00 AM - 4:00 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-media-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link facebook">
+                        <i class="social-icon">📘</i>
+                        <span>Facebook</span>
+                    </a>
+                    <a href="#" class="social-link instagram">
+                        <i class="social-icon">📷</i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="social-link linkedin">
+                        <i class="social-icon">💼</i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="#" class="social-link youtube">
+                        <i class="social-icon">📺</i>
+                        <span>YouTube</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Emergency Contact -->
+    <div class="emergency-contact">
+        <h3>Need Immediate Assistance?</h3>
+        <p>For urgent event requirements or last-minute bookings, call our emergency line:</p>
+        <a href="tel:+919876543211" class="emergency-btn">
+            <i class="emergency-icon">🚨</i>
+            Emergency Line: +91 98765 43211
+        </a>
+    </div>
+</div>
+{% endblock %}

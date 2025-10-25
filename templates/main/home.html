@@ -1,0 +1,167 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Viraya Productions - North Karnataka's Premium Furniture Brand{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero-background">
+        <img src="{% static 'img/1.png' %}" alt="Premium Event Setup" class="hero-image">
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-logo">
+            <img src="{% static 'img/logo.png' %}" alt="Viraya Productions" class="logo">
+        </div>
+        <h1 class="hero-title luxury-heading">Luxury doesn't walk in — it rolls in</h1>
+        <p class="hero-subtitle luxury-text">Proudly North Karnataka's first premium furniture rental & sales brand</p>
+        <div class="hero-buttons">
+            <a href="#collections" class="btn btn-primary">View Collections</a>
+            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            <a href="#booking" class="btn btn-accent">Book Now</a>
+        </div>
+    </div>
+</div>
+
+<!-- Navigation Overview Section -->
+<div class="nav-overview">
+    <div class="container">
+        <h2 class="section-title">Explore Our Website</h2>
+        <div class="nav-grid">
+            <div class="nav-card">
+                <div class="nav-icon">🏠</div>
+                <h3>Home</h3>
+                <p>Welcome to our luxury furniture world</p>
+                <a href="{% url 'home' %}" class="nav-link">Visit Home</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">ℹ️</div>
+                <h3>About Us</h3>
+                <p>Learn about our story and mission</p>
+                <a href="{% url 'about' %}" class="nav-link">Learn More</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">🛋️</div>
+                <h3>Services</h3>
+                <p>Furniture rentals, sales & event styling</p>
+                <a href="{% url 'services' %}" class="nav-link">View Services</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">🖼️</div>
+                <h3>Gallery</h3>
+                <p>See our stunning event setups</p>
+                <a href="{% url 'gallery' %}" class="nav-link">Browse Gallery</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">🛒</div>
+                <h3>Shop</h3>
+                <p>Buy premium furniture & decor</p>
+                <a href="{% url 'shop' %}" class="nav-link">Shop Now</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">⭐</div>
+                <h3>Testimonials</h3>
+                <p>What our clients say about us</p>
+                <a href="{% url 'testimonials' %}" class="nav-link">Read Reviews</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">📞</div>
+                <h3>Contact</h3>
+                <p>Get in touch with our team</p>
+                <a href="{% url 'contact' %}" class="nav-link">Contact Us</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">📝</div>
+                <h3>Blog</h3>
+                <p>Latest trends & inspirations</p>
+                <a href="{% url 'blog' %}" class="nav-link">Read Blog</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">❓</div>
+                <h3>FAQs</h3>
+                <p>Common questions answered</p>
+                <a href="{% url 'faq' %}" class="nav-link">View FAQs</a>
+            </div>
+            <div class="nav-card">
+                <div class="nav-icon">💼</div>
+                <h3>Careers</h3>
+                <p>Join our luxury team</p>
+                <a href="{% url 'careers' %}" class="nav-link">View Jobs</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Intro Section -->
+<div class="intro-section">
+    <div class="container">
+        <div class="intro-content">
+            <h2>Welcome to Viraya Productions</h2>
+            <p>We specialize in creating extraordinary experiences through premium furniture rentals, exclusive sales, and custom event setups that define luxury and elegance in North Karnataka.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Key Highlights Section -->
+<div class="highlights-section">
+    <div class="container">
+        <h2 class="section-title">What We Offer</h2>
+        <div class="highlights-grid">
+            <div class="highlight-card">
+                <div class="highlight-icon">🏺</div>
+                <h3>Premium Furniture Rentals</h3>
+                <p>Exclusive collection of luxury furniture for all your special occasions</p>
+            </div>
+            <div class="highlight-card">
+                <div class="highlight-icon">🛋️</div>
+                <h3>Furniture & Decor Sales</h3>
+                <p>Own premium pieces from our curated collection of luxury furniture</p>
+            </div>
+            <div class="highlight-card">
+                <div class="highlight-icon">🎭</div>
+                <h3>Event Props & Handicraft Items</h3>
+                <p>Unique handicraft items and props to make your events truly special</p>
+            </div>
+            <div class="highlight-card">
+                <div class="highlight-icon">✨</div>
+                <h3>Custom Setups for Events</h3>
+                <p>Bespoke event setups tailored to your vision and requirements</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Featured Gallery Section -->
+<div class="gallery-section">
+    <div class="container">
+        <h2 class="section-title">Featured Event Setups</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="{% static 'img/1.png' %}" alt="Premium Event Setup 1" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h4>Luxury Wedding Setup</h4>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="{% static 'img/2.png' %}" alt="Premium Event Setup 2" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h4>Corporate Event</h4>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="{% static 'img/3.png' %}" alt="Premium Event Setup 3" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h4>Celebration Setup</h4>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="{% static 'img/4.png' %}" alt="Premium Event Setup 4" class="gallery-image">
+                <div class="gallery-overlay">
+                    <h4>Premium Gathering</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

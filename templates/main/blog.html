@@ -1,0 +1,156 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Blog & Inspirations - Viraya Productions{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Blog & Inspirations</h1>
+        <p>Discover Latest Trends, Decor Ideas & Behind-the-Scenes</p>
+    </div>
+
+    <!-- Featured Article -->
+    <div class="featured-article">
+        <div class="featured-content">
+            <div class="featured-image">
+                <img src="{% static 'img/1.png' %}" alt="Luxury Wedding Trends 2025">
+            </div>
+            <div class="featured-text">
+                <span class="article-category">Trends</span>
+                <h2>Luxury Wedding Trends for 2025</h2>
+                <p>Discover the latest trends in luxury wedding decor and furniture that will make your special day unforgettable. From minimalist elegance to opulent grandeur, explore what's trending in North Karnataka's wedding scene.</p>
+                <div class="article-meta">
+                    <span class="author">By Viraya Team</span>
+                    <span class="date">January 15, 2025</span>
+                </div>
+                <a href="#" class="btn btn-primary">Read More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Categories -->
+    <div class="blog-categories">
+        <button class="category-btn active" data-category="all">All Posts</button>
+        <button class="category-btn" data-category="trends">Trends</button>
+        <button class="category-btn" data-category="tips">Decor Tips</button>
+        <button class="category-btn" data-category="behind-scenes">Behind Scenes</button>
+        <button class="category-btn" data-category="inspiration">Inspiration</button>
+    </div>
+
+    <!-- Blog Grid -->
+    <div class="blog-grid">
+        <!-- Decor Tips -->
+        <article class="blog-item" data-category="tips">
+            <div class="blog-image">
+                <img src="{% static 'img/2.png' %}" alt="Small Space Decorating">
+            </div>
+            <div class="blog-content">
+                <span class="article-category">Decor Tips</span>
+                <h3>Maximizing Small Spaces with Luxury Furniture</h3>
+                <p>Learn how to create luxurious setups even in compact spaces. Our expert tips will help you make the most of any venue size.</p>
+                <div class="article-meta">
+                    <span class="author">By Design Team</span>
+                    <span class="date">January 12, 2025</span>
+                </div>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <!-- Behind Scenes -->
+        <article class="blog-item" data-category="behind-scenes">
+            <div class="blog-image">
+                <img src="{% static 'img/3.png' %}" alt="Event Setup Process">
+            </div>
+            <div class="blog-content">
+                <span class="article-category">Behind Scenes</span>
+                <h3>A Day in the Life: Event Setup Process</h3>
+                <p>Take a behind-the-scenes look at how our team transforms empty spaces into luxury event venues. From planning to execution.</p>
+                <div class="article-meta">
+                    <span class="author">By Operations Team</span>
+                    <span class="date">January 10, 2025</span>
+                </div>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <!-- Inspiration -->
+        <article class="blog-item" data-category="inspiration">
+            <div class="blog-image">
+                <img src="{% static 'img/4.png' %}" alt="Traditional Modern Fusion">
+            </div>
+            <div class="blog-content">
+                <span class="article-category">Inspiration</span>
+                <h3>Traditional Meets Modern: Fusion Decor Ideas</h3>
+                <p>Explore how we blend traditional Karnataka craftsmanship with contemporary design elements to create unique event setups.</p>
+                <div class="article-meta">
+                    <span class="author">By Creative Team</span>
+                    <span class="date">January 8, 2025</span>
+                </div>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <!-- Trends -->
+        <article class="blog-item" data-category="trends">
+            <div class="blog-image">
+                <img src="{% static 'img/1.png' %}" alt="Corporate Event Trends">
+            </div>
+            <div class="blog-content">
+                <span class="article-category">Trends</span>
+                <h3>Corporate Event Furniture Trends 2025</h3>
+                <p>Stay ahead with the latest trends in corporate event furniture and setup. Professional yet stylish solutions for business events.</p>
+                <div class="article-meta">
+                    <span class="author">By Business Team</span>
+                    <span class="date">January 5, 2025</span>
+                </div>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <!-- Decor Tips -->
+        <article class="blog-item" data-category="tips">
+            <div class="blog-image">
+                <img src="{% static 'img/2.png' %}" alt="Color Coordination">
+            </div>
+            <div class="blog-content">
+                <span class="article-category">Decor Tips</span>
+                <h3>Perfect Color Coordination for Events</h3>
+                <p>Master the art of color coordination in event decor. Learn how to create harmonious color schemes that enhance your event's atmosphere.</p>
+                <div class="article-meta">
+                    <span class="author">By Design Team</span>
+                    <span class="date">January 3, 2025</span>
+                </div>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+
+        <!-- Behind Scenes -->
+        <article class="blog-item" data-category="behind-scenes">
+            <div class="blog-image">
+                <img src="{% static 'img/3.png' %}" alt="Handcrafted Process">
+            </div>
+            <div class="blog-content">
+                <span class="article-category">Behind Scenes</span>
+                <h3>The Art of Handcrafted Furniture Making</h3>
+                <p>Meet our skilled artisans and learn about the traditional techniques used to create our handcrafted furniture pieces.</p>
+                <div class="article-meta">
+                    <span class="author">By Artisan Team</span>
+                    <span class="date">January 1, 2025</span>
+                </div>
+                <a href="#" class="read-more">Read More →</a>
+            </div>
+        </article>
+    </div>
+
+    <!-- Newsletter Signup -->
+    <div class="newsletter-section">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to our newsletter for the latest decor trends, tips, and behind-the-scenes content</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

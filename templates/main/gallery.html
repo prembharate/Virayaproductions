@@ -1,0 +1,212 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Gallery - Viraya Productions{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Our Collections</h1>
+        <p>Visual Showcase of Our Premium Event Setups</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Events</button>
+        <button class="filter-btn" data-filter="weddings">Weddings</button>
+        <button class="filter-btn" data-filter="corporate">Corporate Events</button>
+        <button class="filter-btn" data-filter="parties">Private Parties</button>
+        <button class="filter-btn" data-filter="shoots">Photo Shoots</button>
+        <button class="filter-btn" data-filter="exhibitions">Exhibitions</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid">
+        <!-- Wedding Events -->
+        <div class="gallery-item" data-category="weddings">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/1.png' %}" alt="Luxury Wedding Setup" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Luxury Wedding</h3>
+                        <p>Elegant ceremony setup with premium furniture</p>
+                        <span class="event-type">Wedding</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/1.png' %}', 'Luxury Wedding Setup')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="weddings">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/2.png' %}" alt="Wedding Reception" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Wedding Reception</h3>
+                        <p>Beautiful reception area with luxury seating</p>
+                        <span class="event-type">Wedding</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/2.png' %}', 'Wedding Reception')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Corporate Events -->
+        <div class="gallery-item" data-category="corporate">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/3.png' %}" alt="Corporate Event Setup" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Corporate Conference</h3>
+                        <p>Professional setup for business events</p>
+                        <span class="event-type">Corporate</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/3.png' %}', 'Corporate Event Setup')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="corporate">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/4.png' %}" alt="Corporate Meeting Setup" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Executive Meeting</h3>
+                        <p>Premium boardroom-style setup</p>
+                        <span class="event-type">Corporate</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/4.png' %}', 'Corporate Meeting Setup')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Private Parties -->
+        <div class="gallery-item" data-category="parties">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/1.png' %}" alt="Private Party Setup" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Private Celebration</h3>
+                        <p>Intimate party setup with luxury furniture</p>
+                        <span class="event-type">Private Party</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/1.png' %}', 'Private Party Setup')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="parties">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/2.png' %}" alt="Birthday Party Setup" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Birthday Celebration</h3>
+                        <p>Elegant birthday party arrangement</p>
+                        <span class="event-type">Private Party</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/2.png' %}', 'Birthday Party Setup')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photo Shoots -->
+        <div class="gallery-item" data-category="shoots">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/3.png' %}" alt="Fashion Photo Shoot" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Fashion Shoot</h3>
+                        <p>Stylish backdrop for fashion photography</p>
+                        <span class="event-type">Photo Shoot</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/3.png' %}', 'Fashion Photo Shoot')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="shoots">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/4.png' %}" alt="Product Photo Shoot" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Product Photography</h3>
+                        <p>Professional setup for product shoots</p>
+                        <span class="event-type">Photo Shoot</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/4.png' %}', 'Product Photo Shoot')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Exhibitions -->
+        <div class="gallery-item" data-category="exhibitions">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/1.png' %}" alt="Trade Exhibition Setup" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Trade Exhibition</h3>
+                        <p>Professional booth setup for exhibitions</p>
+                        <span class="event-type">Exhibition</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/1.png' %}', 'Trade Exhibition Setup')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="gallery-item" data-category="exhibitions">
+            <div class="gallery-image-container">
+                <img src="{% static 'img/2.png' %}" alt="Art Exhibition Setup" class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="gallery-content">
+                        <h3>Art Exhibition</h3>
+                        <p>Elegant display setup for art shows</p>
+                        <span class="event-type">Exhibition</span>
+                    </div>
+                    <button class="gallery-btn" onclick="openLightbox('{% static 'img/2.png' %}', 'Art Exhibition Setup')">
+                        <i class="zoom-icon">🔍</i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="gallery-cta">
+        <h2>Inspired by Our Work?</h2>
+        <p>Let us create a memorable setup for your next event</p>
+        <div class="cta-buttons">
+            <a href="{% url 'services' %}" class="btn btn-primary">View Services</a>
+            <a href="#contact" class="btn btn-secondary">Get Quote</a>
+        </div>
+    </div>
+</div>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="lightbox">
+    <div class="lightbox-content">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-image" src="" alt="">
+        <div class="lightbox-caption">
+            <h3 id="lightbox-title"></h3>
+        </div>
+    </div>
+</div>
+{% endblock %}

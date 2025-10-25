@@ -1,0 +1,190 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}FAQs - Viraya Productions{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Frequently Asked Questions</h1>
+        <p>Everything You Need to Know About Our Services</p>
+    </div>
+
+    <!-- FAQ Categories -->
+    <div class="faq-categories">
+        <button class="faq-category-btn active" data-category="all">All Questions</button>
+        <button class="faq-category-btn" data-category="rental">Rental Process</button>
+        <button class="faq-category-btn" data-category="delivery">Delivery & Setup</button>
+        <button class="faq-category-btn" data-category="customization">Customization</button>
+        <button class="faq-category-btn" data-category="pricing">Pricing & Payment</button>
+    </div>
+
+    <!-- FAQ Items -->
+    <div class="faq-section">
+        <!-- Rental Process -->
+        <div class="faq-item" data-category="rental">
+            <div class="faq-question">
+                <h3>How far in advance should I book furniture for my event?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>We recommend booking at least 2-3 weeks in advance for regular events, and 4-6 weeks for peak season (wedding season, festivals). For last-minute bookings, we'll do our best to accommodate based on availability.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="rental">
+            <div class="faq-question">
+                <h3>What is included in the rental package?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Our rental package includes delivery, setup, and pickup. We also provide basic maintenance during the event. Additional services like event styling, custom arrangements, and extended support are available at extra cost.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="rental">
+            <div class="faq-question">
+                <h3>Do you require a deposit for rentals?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we require a 30% advance payment to confirm your booking, with the remaining amount due 48 hours before the event. We also require a refundable security deposit based on the rental value.</p>
+            </div>
+        </div>
+
+        <!-- Delivery & Setup -->
+        <div class="faq-item" data-category="delivery">
+            <div class="faq-question">
+                <h3>Do you deliver and set up furniture?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we provide complete delivery and setup services. Our professional team will deliver, arrange, and style your furniture according to your requirements. We also handle pickup after the event.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="delivery">
+            <div class="faq-question">
+                <h3>What areas do you serve?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>We primarily serve North Karnataka including Hubli, Dharwad, Belgaum, and surrounding areas. For events outside our primary service area, delivery charges may apply. Contact us to confirm service availability.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="delivery">
+            <div class="faq-question">
+                <h3>What if there are access issues at the venue?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>We conduct a site visit for complex setups to assess access and logistics. If there are access challenges, we'll work with you to find solutions or suggest alternative arrangements.</p>
+            </div>
+        </div>
+
+        <!-- Customization -->
+        <div class="faq-item" data-category="customization">
+            <div class="faq-question">
+                <h3>Can you customize furniture for specific themes?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Absolutely! We specialize in custom setups and themed arrangements. Our design team can create unique configurations, color schemes, and layouts to match your event theme perfectly.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="customization">
+            <div class="faq-question">
+                <h3>Do you offer event styling consultation?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we provide complimentary initial consultation and detailed styling services. Our experts can help you visualize your event setup and create mood boards for your perfect event.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="customization">
+            <div class="faq-question">
+                <h3>Can you create handcrafted items for specific events?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, our skilled artisans can create custom handcrafted pieces. However, custom orders require 4-6 weeks lead time and may involve additional costs based on complexity and materials.</p>
+            </div>
+        </div>
+
+        <!-- Pricing & Payment -->
+        <div class="faq-item" data-category="pricing">
+            <div class="faq-question">
+                <h3>How are rental prices calculated?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Rental prices are based on the duration of use, type of furniture, delivery distance, and additional services required. We provide detailed quotes with transparent pricing for all services.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="pricing">
+            <div class="faq-question">
+                <h3>What payment methods do you accept?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>We accept cash, bank transfers, UPI payments, and major credit/debit cards. Corporate clients can also arrange payment through company accounts with proper documentation.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="pricing">
+            <div class="faq-question">
+                <h3>Are there any hidden charges?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>No hidden charges! All costs including delivery, setup, and basic maintenance are included in our quoted price. Any additional services will be clearly communicated and agreed upon beforehand.</p>
+            </div>
+        </div>
+
+        <!-- General -->
+        <div class="faq-item" data-category="all">
+            <div class="faq-question">
+                <h3>What if furniture gets damaged during the event?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Normal wear and tear is expected and covered. For significant damage beyond normal use, repair or replacement costs will be deducted from the security deposit. We assess all items upon pickup.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="all">
+            <div class="faq-question">
+                <h3>Do you provide backup furniture in case of issues?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Yes, we maintain backup inventory for critical items. In case of any issues with booked furniture, we'll provide suitable alternatives immediately to ensure your event runs smoothly.</p>
+            </div>
+        </div>
+
+        <div class="faq-item" data-category="all">
+            <div class="faq-question">
+                <h3>Can I visit your showroom before booking?</h3>
+                <span class="faq-toggle">+</span>
+            </div>
+            <div class="faq-answer">
+                <p>Absolutely! We encourage clients to visit our showroom to see our furniture collection firsthand. We're open Monday-Sunday with flexible timings. Please call ahead to schedule your visit.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact CTA -->
+    <div class="faq-cta">
+        <h2>Still Have Questions?</h2>
+        <p>Our team is here to help you with any specific requirements or concerns</p>
+        <div class="cta-buttons">
+            <a href="{% url 'contact' %}" class="btn btn-primary">Contact Us</a>
+            <a href="tel:+919876543210" class="btn btn-secondary">Call Now</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
